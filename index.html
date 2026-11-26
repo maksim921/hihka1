@@ -1,0 +1,18 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ШИШКА · Дома у озера</title><link rel="stylesheet" href="./style.css"></head><body><main><header><h1><span class="cone" aria-hidden="true">❖</span> ШИШКА</h1><section class="filters"><label>Вместимость от<select id="capacity"><option value="1">Любая</option><option value="2">2 гостей</option><option value="4">4 гостей</option><option value="6">6 гостей</option></select></label><label>Цена за ночь<select id="limit"><option value="99999">Любая</option><option value="4500">До 4 500 ₽</option><option value="6500">До 6 500 ₽</option></select></label><button class="plain" id="clear">Сбросить фильтры</button></section><nav><a href="#all">Список домов</a><a href="#mine">Мои брони ↗</a></nav></header><p role="alert" id="warning"></p><div class="layout"><section><div class="mapkey"><span>↟ Сосновый лес</span><span>Берег озера ≋</span></div><div class="grid" id="plan" aria-label="Схема участков"></div><p id="empty" hidden>Подходящих домов нет. Измените фильтры.</p></section><aside hidden><img class='hero-photo' id='photo' alt=''><h2 id="title">Выберите дом</h2><p id="detail">Нажмите на свободный участок на схеме или выберите дом в списке.</p><form id="form" novalidate><label>Гости<input aria-describedby="guestError" id="guests" type="number" min="1" required value="1"></label><small id="guestError" class="err"></small><label>Ночи<input aria-describedby="nightError" id="nights" type="number" min="1" max="30" required value="1"></label><small id="nightError" class="err"></small><strong id="total" aria-live="polite">Итого —</strong><button class="action">Забронировать</button></form></aside></div><div class="notice"><p role="status" id="msg"></p><a id="showOrders" href="#mine" hidden>Посмотреть мои брони →</a></div><h2 id="all">Все дома</h2><div class="rows" id="list"></div><h2 id="mine" tabindex="-1">Мои брони</h2><div id="orders"></div><footer>Учебное демо: бронирования сохраняются только в этом браузере.<button class="plain" id="reset">Сбросить демо</button></footer><dialog class="house-gallery" id="gallery" aria-labelledby="galleryTitle">
+  <header class="gallery-header">
+    <h2 id="galleryTitle"></h2>
+    <button type="button" class="plain" id="closeGallery" autofocus>Закрыть <span aria-hidden="true">×</span></button>
+  </header>
+  <div class="gallery-body">
+    <div class="gallery-tabs" aria-label="Виды дома" role="group">
+      <button type="button" id="showInside" aria-pressed="true">Интерьер</button>
+      <button type="button" id="showOutside" aria-pressed="false">Фасад</button>
+    </div>
+    <figure>
+      <img id="galleryPhoto" alt="">
+      <figcaption id="galleryCaption"></figcaption>
+    </figure>
+    <p id="galleryFacts"></p>
+    <button type="button" class="action" id="galleryBook">Выбрать для брони</button>
+  </div>
+</dialog></main><script type="module" src="./main.js"></script></body></html>
